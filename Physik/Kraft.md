@@ -1,0 +1,6 @@
+- Unter Kraft versteht man im Physikalischen Kontext eine Einwirkung auf einen Körper, welche diesen Beschleunigt.
+- Berechnung:
+	- Kraft = [[Masse]] `*` [[Beschleunigung]]
+- $F=m*a$
+- Si Einheit: Newton (N)
+- $1N=1Kg*1m/s²$

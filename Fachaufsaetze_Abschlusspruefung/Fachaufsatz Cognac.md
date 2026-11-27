@@ -1,0 +1,41 @@
+- was ist Cognac
+	- **Branntwein**
+	- **mit geografisch geschützter Herkunftsbezeichnung**
+		- im Westen Frankreichs
+		- Herstellung muss in diesem Gebiet stattfinden
+		- Gesetzliche Regelungen kontrolliert von eigener Behörde
+- Herstellung des Weins
+	- Nur zugelassene Weissweinsorten (überwiegend Ugniblanc)
+	- Trauben werden gekeltert, Saft wird vergoren
+	- Wein darf mit Brennwein von min 18% bis 24% aufgestärkt werden
+- Destillation
+	- Charentaiser Verfahren ist vorgeschrieben
+	- Anlage
+		- Direkte Befeuerung ist vorgeschrieben
+		- Aus Kupfer
+		- Ohne Verstärkerböden
+	- Mindestens 2 Vorgänge
+		- Rauhbrand: 28-32%
+		- Feinbrand: 65-72%
+			- dadurch **Gärnebenprodukte**
+	- Letze Destillation am 31.3. im Jahr nach der Ernte
+- Lagerung und Reifung
+	- in identifizierten Cognaclagern
+	- in Eichenholzfässern
+		- Limousin und Troncais
+		- Erst junge Fässer, dann Alte
+	- Volumen zwischen 300-400l
+	- **Gwollte Rektionen sind Ethanolyse, Oxidationsreaktionen, Veresterung und Acetalisierung**
+	- Reifezeit minimum 2 Jahre
+		- ab 1.4. gezählt
+	- Alkoholgehalt wird während der Reifezeit kontinuierlich langsam auf Trinkstärke abgesenkt
+	- Zusammenstellen der Destillate, Filtration (Modulfilter) und Abfüllung
+- Gesetzliche Bestimmungen
+	- MAG: 40% vol
+	- Zuckerung bis 20g/lFp
+	- Zugabe von Heißauszügen aus Eichenholz erlaubt
+	- Farbanpassung mit Zuckerkulör
+- Vermarktung:
+	- Altersangaben verklausuliert
+		- VSOP etc
+	- Angabe der Anbauregion ist erlaubt, wenn 100% der Destillate aus Weinen der angegebenen Region stammen

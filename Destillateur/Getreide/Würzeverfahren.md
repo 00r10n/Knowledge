@@ -1,0 +1,2 @@
+Im Würzeverfahren wird vor der [[Gärung]] der [[Getreide]] [[Maische]] *geläutert*. Das Heißt, nach dem [[Getreideverarbeitung Einmaischen|DSA]] verfahren und vor Einleitung der [[Gärung]] wird der Feststoff ([[Treber]]) von der [[Extrakt]]-haltigen Flüssigkeit ([[Würze]]) getrennt.
+Danach wird nur die Würze vergoren.

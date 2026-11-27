@@ -1,0 +1,45 @@
+# Wacholderbeere
+- Stammt aus Europa und Nord- West Asien
+	- 75% aus **Mazedonien**
+- Geruch und Geschmack
+	- intensiv aromatisch
+	- würzig
+	- süßlich
+	- fruchtig
+	- Pfeffrig
+- Inhaltsstoffe in getrockneter Ware
+	- 25% **Zucker**
+	- 10% Fettes Öl
+	- Bitterstoff Juniperin
+	- Wachs
+	- Harz
+	- Eiweiß
+	- Säuren
+	- Pektin
+# Verarbeitung in der Spirituosenindustrie
+- Typische Spirituosen:
+	- Gin
+	- Steinhäger
+	- Wacholder
+- Halbfabrikate:
+	- Wacholderdestillat
+		- Fraktioniertes Destillat von unvergorenen Wacholderbeeren in ELU
+		- Beeren werden angequetscht und in ELU mazeriert
+		- Anschließend folgt eine fraktionierte Destillation
+		- Findet verwendung in Wacholder, Gin
+	- Wacholderlutter
+		- Nicht fraktioniertes Destillat von ange- ver- gorener Wacholdermaische
+		- Wacholderbeeren werden angequetscht und mit Wasser  und Hefe eingemaischt.
+		- 1-2 Wochen Gärung ergeben 1-2% Alkohol.
+		- Anschließende einfache nicht fraktionierte Destillation
+		- ergibt Wacholderlutter mit weniger als 15% Alkohol
+			- Kratziges Aroma
+			- Trüb
+			- ölaugen
+		- zur Weiterverarbeitung häufig aufspritten mit neutralalkohol und erneute Destillation. z.B. für Steinhäger (mag 38%)
+			- Fraktioniert
+	- Deterpenisierung empfiehlt sich:
+		- Herabsetzen auf 40% vol
+		- Kältefiltration
+		- evtl aufspritten
+	- Anschließend kann auf Trinkstärke eingestellt und vermarktet werden.

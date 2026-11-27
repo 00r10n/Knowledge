@@ -1,0 +1,8 @@
+|                  | [[Kreiselpumpe]]            | [[Verdrängerpumpen]]                                                                            | [[Verdrängerpumpen]]                 | [[Strahlpumpen]]          |
+| ---------------- | --------------------------- | ----------------------------------------------------------------------------------------------- | ------------------------------------ | ------------------------- |
+|                  |                             | Rotierend                                                                                       | Hin-Her Gehend                       |                           |
+| **Arbeitsweise** | Dynamisch                   | Statisch                                                                                        | Statisch                             | Dynamisch                 |
+| **Förderung**    | Stetig                      | Nahezu Stetig                                                                                   | Pulsierend                           | Stetig                    |
+| **Grundlage**    | Strömung                    | Verdrängung                                                                                     | Verdrängung                          | Strahl                    |
+| **Bauart**       | Kreisel- Seitenkanal- Pumpe | Exzenterschnecken- Kreiskolben- Drehkolben- Zahnrad- Innenverzahnte Verdränger- Schlauch- Pumpe | Kolben- Membran- Membrankolben-Pumpe | Flüssigkeits- strahlpumpe |
+![[Pasted image 20250224123938.png]]

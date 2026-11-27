@@ -1,0 +1,1 @@
+Siedepunkt eines Stoffes ist die [[Temperatur]], ab welcher der Stoff seinen [[Aggregatzustand]] von [[Flüssig]] nach [[Gasförmig]] wechselt.

@@ -1,0 +1,18 @@
+# Verschiedene Kümmelliköre
+- Berliner Kümmel
+	- 32-48%Vol
+	- 100g/l Zucker
+- Kümmellikör
+	- 30-38%Vol
+	- 200-300g/l Zucker
+- Allasch
+	- 40-45%Vol
+	- 300-400g/l Zucker
+	- Ohne Einsatz Etherischer Öle
+- Getreide-Kümmellikör
+	- 40-45%Vol
+	- 300-400g/l
+	- nur aus Kornfeindestillat
+- Kristall-Kümmellikör
+	- auch Eiskümmel
+	- Zucker-Alkohol Verhältnis, das Kristallbildung sicher stellt

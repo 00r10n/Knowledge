@@ -1,0 +1,11 @@
+- Verfahren zur Gewinnung wertvoller Drogeninhaltsstoffe
+# Arten:
+- [[Mazeration]]
+	- klassische Kaltextraktion
+	- Drogen ruhen in [[AWM]]
+- [[Digestion]]
+	- Drogen ruhen in [[AWM]]
+	- Lösungsmittel ist erwärmt
+- [[Perkolation]]
+	- Lösungsmittel sickert durch Drogenpackung
+	- vollständigere Extraktion

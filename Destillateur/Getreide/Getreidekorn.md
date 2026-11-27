@@ -1,0 +1,61 @@
+# Aufbau
+![[images 1.jpg]]
+## Bestandteile und Aufbau:
+- Mehlkörper (Endosperm)
+	- **Rund 80% der Kornmasse**
+	- Besteht aus großen Zellen in die [[Stärke]] Körner eingebettet sind
+	- dient als Nährstoffvorrat
+- Aleuron Schicht
+	- umgibt den Mehlkörper (außer unten $\rightarrow$ Schildchen)
+	- besteht aus wabenförmigen Zellen
+	- enthält vorwiegend Eiweiß (Enzyme)
+- Keimling
+	- **2-5% der Kornmasse**
+	- enthält Wurzel und Blatt Keimanlage
+	- viele kleine dünnwandige Zellen
+	- reich an Fett und Eiweiß
+	- Fett in Keimanlage kann nach Zerkleinerung ranzig werden
+	- -> Zerkleinerung möglichst kurz vor Verarbeitung
+- Schildchen
+	- Trennt Keimling und Mehlkörper
+	- versorgt Keimling mit Stärke
+- Randschichten
+	- **rund 15% der Kornmasse**
+	- Harte hornige Schicht
+	- Umgibt das gesamte Korn
+	- Besteht aus
+		- Fruchtschale
+		- und direkt darunter Samenschale
+	- Überwiegend aus Cellulose
+	- Schützen Korn und Keimling
+- Vitamine und Mineralstoffe insbesondere in Aleuron- und Randschicht und Keimling
+- Körner meist von harten Spelzen umgeben
+- Grannen sind Nadelförmige Fortsätze der Spelzen
+- Spelzen und Korn Stark verbunden bei:
+	- [[Gerste]]
+	- [[Hafer]]
+	- [Dinkel](Sonstige%20Getreide.md)
+	- [[Reis]]
+	- [[Hirse]]
+- Nacktkörner:
+	- [[Weizen]]
+	- [[Mais]]
+	- [[Roggen]]
+## Inhaltsstoffe
+- 70% Kohlenhydrate (vorwiegend Stärke)
+- 12-13% Wasser
+- 10-12% Eiweißstoffe
+- 2% Fette
+- 1-2% Mineralstoffe
+	- Magnesium
+	- Kalium
+	- Phosphor
+	- Calcium
+	- Zink
+	- Eisen
+	- Mangan
+- 1-2% Vitamine
+	- Vitamin B1
+	- Vitamin B2
+	- Vitamin E
+- Energie: 1440 Kj/100g

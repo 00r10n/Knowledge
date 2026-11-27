@@ -1,0 +1,55 @@
+- Definition:
+	- Trübungen sind subjektiv optische Eindrücke, die durch Streuung von einfallendem Licht durch Partikel in Spirituosen hervorgerufen werden.
+	- Trübungen können Festkörper, unlösliche Flüssigkeiten und Gase sein.
+- Erscheinungsformen:
+	- Schlieren/ Wolkenbildung
+	- Kristalline Ausfällungen
+	- Ölige Schicht
+	- Bodensatz
+	- Opaleszenz
+- Trübungsursachen
+	- Sehr Vielfältig
+	- Eisen + Gerbstoff
+	- zu viel Etherisches Öl
+	- Pektine
+	- Eiweiße
+	- ...
+	- auf 1-2 näher eingehen
+- Entfernen/ Vermeiden der Trübungen
+	- Wasserenthärtung
+	- Eisenkontakt vermeiden
+	- Filtration
+	- Schönung
+- Schönung
+	- Schönung ist der Zusatz von Schönungsmitteln, um Trübungen zu entfernen oder potentielle Trübungsbildner zu entfernen, der über eine Filtration hinaus wirkt und eine langfristige Stabilisierung zum Ziel hat.
+- Schönungsmittel
+	- Eingeteilt nach wirkungsweise:
+		- Eiweißhaltige
+			- Werden dem Produkt zugesetzt, koloidal gelöst.
+			- Alkoholgehalt oder Reaktion mit Trübungsbildnern führen zum Koagulieren
+			- Schönungsmittel flockt aus und umschließt teils Trübungsbildner (Absorption)
+			- Aufgrund von höherer Dichte als Produkt sinkt ausgeflockt zu Boden und reißt evtl noch weitere Trübungsbildner mit zu Boden. (Adsorption)
+			- Kann durch Sedimentation und Filtration entfernt werden -> Klärung
+			- Beispiele:
+				- Eiweiß
+				- Hausenblase
+				- Milch
+				- AgarAgar
+				- Gelatine
+		- Mechanisch wirkende
+			- Werden Produkt zugesetzt, können nicht gelöst werden.
+			- sinken in ihrer chemischen Struktur unverändert zu Boden
+			- wegen höherer Dichte
+			- Binden dabei durch ihre Polarität und oder äußere Struktur Trübungsbildner an sich und reißen diese mit (Adsorption)
+	- Eiweißhaltige sind nur für extraktfreie oder extraktarme spirituosen geeignet. Ist die Dichte des zu schönenden Produktes zu hoch, schwimmen Eiweißhaltige nur oben auf und klären nicht, oder verbleiben sogar selbst als Trübung im Produkt
+	- Für Eiweiß geeignet: 
+		- Weindestillat
+		- Apfeldestillat
+		- Getreidedestillat
+	- Für Mechanische gut geeignet:
+		- Honiglikör
+		- Fruchtsaftliköre
+- Problem
+	- Ursachen für Trübungen können sehr vielfältig sein und müssen nicht allein verantwortlich sein.
+- Ursache einengen:
+	- Wird Trübung bei Alkoholzugabe schlimmer oder weniger schlimm?

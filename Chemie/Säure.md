@@ -1,0 +1,1 @@
+Organische Säuren haben die Chemische Formel: R-COOH

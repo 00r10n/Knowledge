@@ -1,0 +1,19 @@
+# Weiterverarbeitung zu Darrmalz
+- Grünmalz muss getrocknet werden
+	- Hoher Wassergehalt (43-44%) -> Nicht haltbar
+- Deshalb Trocknung bis Wassergehalt < 5% (=> Darren)
+- Anfang des Darrens
+	- Nicht zu heiß wegen zu hoher Nässetemperatur
+	- Auf oberen Horde (=Boden des Trocknungsofen (= Darre))
+	- Temperatur 25-40°C
+	- Dauer ca. 12h
+	- bis Wassergehalt ~10%
+- Weitere Trocknung (=Abdarren)
+	- auf untere Horde
+	- Temperatur 40-45°C
+	- Dauer ca.12h
+	- bis Wassergehalt <5%
+- Darrmalz ist haltbar
+- Enzyme werden inaktiv
+- Annehmbarer Enzymverlust
+	- Darrmalz hat ca.70-80% Verzuckerungskraft von Grünmalz

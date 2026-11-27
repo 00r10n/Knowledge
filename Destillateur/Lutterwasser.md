@@ -1,0 +1,1 @@
+Ist der flüssige Rückstand in der Brennblase nach dem [[Feinbrand]].

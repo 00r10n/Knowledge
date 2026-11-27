@@ -1,0 +1,3 @@
+- Farbloses Gas
+- Ordnungszahl: 8
+- Zeichen: O

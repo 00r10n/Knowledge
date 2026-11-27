@@ -1,0 +1,53 @@
+# Rohstoffe:
+- Rohstoffe sind die (Abfall-) Produkte der Zuckergewinnung aus Zuckerrohr
+	- z.B. **Melasse**
+	- Skimmings
+	- Zuckerrohrsaft
+- Anbaugebiete: Karibik, Südamerika, Asien
+# Herstellung von leichtem/ Weissem Rum
+- Herstellung ähnelt der von Neutralalkohol.
+- Zuckerrohr-Saft und/oder Melasse wird kontrolliert vergoren
+	- Reinzuchthefen, Saubere Tanks, Kontrollierte Temperatur
+- Vergorene Maische wird im Kolonnenverfahren hoch rektifiziert destilliert.
+	- Abtriebsgrenze von 96%vol
+- Dadurch geringer Anteil an Gärnebenprodukten => kaum/Keine Lagerung benötigt
+# Herstellung von Schwerem Rum
+- Maischebereitung
+	- Maische wird aus Melasse, Wasser, Skimmings und **Dunder** (=Infizierte Schlempe) angesetzt.
+- Gärung in offenen Gärbehältern in Spontangärung
+	- Dauer ca 10-14 Tage
+	- Temperatur 35-40°C
+	- Bildung von Alkohol 4-6%Vol und Aromastoffen wie
+		- flüchtige Säuren
+		- Höhere Alkohole
+- Destillation:
+	- Im Retortenverfahren.
+		- Dämpfe werden durch Nachläufe aus vorangegangener Destillation geleitet
+		- um Erhalt von Fuselölen zu gewährleisten.
+	- Fraktionierte Destillation:
+		- Alkoholgehalt des Brandes von ~85%vol
+- **Lagerung**
+	- in Holzfässern oder Stahltanks
+	- Reifezeit von Monaten bis hin zu 20+ Jahren
+	- Bildung des typischen Rum- Aromas durch Reifereaktionen:
+		- Acetalisierungen
+		- Veresterung
+			- Buttersäureethylester
+			- Ameisensäureethylester
+# Gesetzliche Vorschriften:
+- Spirituose aus vergorenen Zuckerrohrprodukten
+- Abtriebsgrenze: 96%Vol
+- MAG: 37,5%Vol
+- Keine Aromatisierung oder Fremdalkohol erlaubt
+- Süßung: max 20 g/lfp
+- Farbanpassung mit Zuckerkulör erlaubt
+# Vermarktung
+- Original Rum:
+	- Importiert und unverändert abgefüllt (mischung von Originalrums erlaubt)
+- Echter Rum
+	- Originalrum, der im Importland herabgesetzt, gezuckert, Farblich angepasst wird
+- **Rum-Verschnitt**
+	- Verschnitt von Rum mit ELU, mit 5% Alkohol aus Original rum
+	- MAG 37,5%Vol
+	- Nur in Deutschland erlaubt
+	- Bezeichnung ist :**Spirituose** Rum-Verschnitt

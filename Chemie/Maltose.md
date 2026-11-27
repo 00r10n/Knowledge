@@ -1,0 +1,6 @@
+Zweifach[[Zucker]] aus zwei [[Glucose]]molekülen
+Struktur:
+```smiles
+C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@@H]2[C@H](OC([C@@H]([C@H]2O)O)O)CO)O)O)O)O
+```
+Summenformel: $C_{12}H_{22}O_{11}$

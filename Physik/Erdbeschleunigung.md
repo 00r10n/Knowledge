@@ -1,0 +1,2 @@
+- Die Erdbeschleunigung ist die, aus der [[Massenanziehungskraft]] der Erde resultierende [[Beschleunigung]], welche auf alle Massestücke auf der Erde wirkt.
+- sie beträgt im mittel $9,81\frac m{s²}$

@@ -1,0 +1,2 @@
+- Explosion aerosoler Feststoffe
+- Bedarf der feinen Zerstäubung von brennbarem Feststoff in der Luft

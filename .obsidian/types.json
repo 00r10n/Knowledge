@@ -1,0 +1,13 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "MaxZucker": "number",
+    "MAG": "number",
+    "MAG%": "number",
+    "MaxZuckerG/Lfp": "number",
+    "Rohstoffe/Verarbeitung": "multitext",
+    "Dichte": "number"
+  }
+}

@@ -1,0 +1,13 @@
+- bis zu 50 verschiedene Stoffe
+- Sieden zwischen 80-160°C
+- Höhere Alkohole
+- Entstehen aus [[Aminosäuren]] und [[Kohlenhydrate]]n
+- farblos bis braun
+- brennbar
+- giftig
+- bilden [Azeotrope Gemische](<Azeotropes Gemisch)
+# Fuselölwäsche
+- Fuselöle werden kondensiert
+- durch [[Florentiner Flasche]] geleitet
+	- Fuselöl wird abgeleitet
+	- Nicht- Fuselöl wird zurück in die Blase geleitet 

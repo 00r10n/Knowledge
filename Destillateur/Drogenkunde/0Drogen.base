@@ -1,0 +1,22 @@
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.path.contains("Drogenkunde")
+        - file.name != "Drogen.base"
+    order:
+      - file.name
+      - Ampulle
+      - Art
+      - Familie
+      - Geruch
+      - Geschmack
+      - Verarbeitung
+    sort:
+      - property: Ampulle
+        direction: ASC
+      - property: file.name
+        direction: ASC
+      - property: Geschmack
+        direction: DESC

@@ -1,0 +1,38 @@
+- Stonsdorfer ist eine Fruchtsaft-Kräuterspirituose (Bitter[[likör]])
+- Stonsdorfer war zunächst Herkunftsbezeichnung, dann Gattungsbezeichnung
+- violett-rötliche Färbung
+- Erfunden von Christian G. Koerner
+- Ursprung im Riesengebirge in Stonsdorf (heute Stanizow)
+- Erste Vermarktung 1810 in Stonsdorf als *Stonsdorfer Bitter*
+- Typisch mit heidelbeer
+- 200-250g Zucker /LFP
+# Herstellung von 1L Stonsdorfer (ca.35%Vol)
+## Extrakt Ansatz
+- [ ] 5g getrocknete [[Heidelbeeren]]
+- [ ] 4g [[Johannisbrot]]
+- [ ] 3g [[Anis]]
+- [ ] 3g [[Sternanis]]
+- [ ] 3g [[Chinarinde]]
+- [ ] 2g [[unreife Pomeranzen]]
+- [ ] 2g [[Curaçaoschalen]]
+- [ ] 1g [[Koriander]] Samen
+- [ ] 1g [[Zimt]]
+- [ ] 1g [[Pfefferminze]]
+- [ ] 0,5g [[Galgantwurzel]]
+- [ ] 0,5g [[Wermutkraut]]
+- [ ] 0,5g [[Piment]]
+- [ ] 0.5g [[Gewürz Nelken]]
+- [ ] 130 ml Sprit
+- [ ] 120 ml [[Wasser]]
+- Drogen zerkleinern und mit AWM 14 Tage lang extrahieren
+- Ansatz über Papierfilter [filtrieren](Filtration.md) 
+- so viel Wasser nachgießen, dass 250 ml Extrakt erhalten werden
+## Stonsdorfer
+- [ ] 250ml Extrakt
+- [ ] 280ml Sprit
+- [ ] 230ml [[Zuckerlösung]] -- Weniger!
+- [ ] 150ml Heidelbeersaft
+- [ ] [[Wasser]]
+- Zutaten gut durchmischen
+- Wasser bis 1Liter marke auffüllen
+- Likör muss einige Tage ruhen und wird durch Lagerung immer feiner

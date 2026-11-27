@@ -1,0 +1,1 @@
+Aldehyde sind organische chemische Substanzen mit der Strukturformel R-CH=O

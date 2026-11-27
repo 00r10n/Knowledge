@@ -1,0 +1,11 @@
+# Entkeimung
+- **Chemische Verfahren**
+	- Gut für Trinkwasseraufbereitung da Nachwirkung
+	- [[Chlor]]
+	- [[Ozon]]
+	- [[Silber]]
+- **Physikalische Verfahren**
+	- Gut für Spirituosenindustrie da kein Geschmacksveränderung
+	- [[UV-Licht]]
+	- [[Sterilfiltration]]
+	- [[Umkehrosmose]]

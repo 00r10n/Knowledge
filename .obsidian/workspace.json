@@ -1,0 +1,265 @@
+{
+  "main": {
+    "id": "1d93a7aaf6756d38",
+    "type": "split",
+    "children": [
+      {
+        "id": "7241c92af681c16b",
+        "type": "tabs",
+        "dimension": 72.97297297297297,
+        "children": [
+          {
+            "id": "d7ccfa1ff0f5495c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mathematik/Lineare Gleichungssysteme.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Lineare Gleichungssysteme"
+            },
+            "group": "3903cafb9c12bd40"
+          }
+        ]
+      },
+      {
+        "id": "f8155109186c7589",
+        "type": "tabs",
+        "dimension": 27.027027027027028,
+        "children": [
+          {
+            "id": "a7891901d0b15f98",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "Mathematik/Lineare Gleichungssysteme.md",
+                "options": {
+                  "collapse-filter": true,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 0.949683966808721,
+                  "close": true
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Graph of Lineare Gleichungssysteme"
+            },
+            "group": "3903cafb9c12bd40"
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8b0af053a6a7a1cf",
+    "type": "split",
+    "children": [
+      {
+        "id": "679160943421ed96",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "639c205daafd9ec1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "7c1143399f263602",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "geschichte",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7aa36444d25a86d9",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "d4b7604446b8d45c",
+    "type": "split",
+    "children": [
+      {
+        "id": "2c6494a6714d127b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "951f800764cf4c3c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Computer/SSH.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for SSH"
+            }
+          },
+          {
+            "id": "fb62bc1acc2d25b6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Computer/SSH.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from SSH"
+            }
+          },
+          {
+            "id": "16702ae9421ab89c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "205358d891356cea",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Computer/SSH.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of SSH"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "d7ccfa1ff0f5495c",
+  "lastOpenFiles": [
+    "Mathematik/Fläche.md",
+    "Mathematik/Lineare Gleichungssysteme.md",
+    "Destillateur/Drogenkunde/0Drogen.base",
+    "Destillateur/Drogenkunde/Aloe.md",
+    "Fachaufsaetze_Abschlusspruefung/Fachaufsatz Verarbeitung von Wacholderbeeren.md",
+    "Fachaufsaetze_Abschlusspruefung/Fachaufsatz Cognac.md",
+    "Destillateur/Hefe.md",
+    "Destillateur/Getreide/Satzhefeführung.md",
+    "Chemie/Glucose.md",
+    "Chemie/Invertzucker.md",
+    "Destillateur/EU Spirituosenverordnung.md",
+    "Destillateur/Spirituosen/Geist.md",
+    "Mathematik/Mischungsformel.md",
+    "Mathematik/Körper.md",
+    "Mathematik/Mischungskreuz.md",
+    "Mathematik/Integralrechnung.md",
+    "Markdown 101.md",
+    "Destillateur/Spirituosen/Whisky.md",
+    "Destillateur/Getreide/Getreidesorten/Gerste.md",
+    "Mathematik/Trigonometrie/Additionstheoreme.md",
+    "Mathematik/Trigonometrie/Trigonometrie.md",
+    "Destillateur/Alkoholsteuer.md",
+    "Destillateur/Abwasser.md",
+    "Destillateur/Arbeitsschutz.md",
+    "Mathematik/Trigonometrie",
+    "Bildquellen/Pasted image 20260910071131.png",
+    "Präfixe.md",
+    "Destillateur/Drogenkunde/Myrrhe.md",
+    "Destillateur/Drogenkunde/Wermut.md",
+    "Destillateur/Fachaufsätze.base",
+    "Bildquellen/00394437-Verschiedene-Reiskoerner-auf-Holzbrett-Langkorn-Camargue-Rundkorn-und-Wildreis.jpg",
+    "Fachaufsaetze_Abschlusspruefung",
+    "Bildquellen/Pasted image 20260415124335.png",
+    "Bildquellen/Pasted image 20260415113213.png",
+    "Bildquellen/Pasted image 20260415113045.png",
+    "Bildquellen/Pasted image 20260415083751.png",
+    "Bildquellen/20260413_091439.jpg",
+    "Bildquellen/Pasted image 20260413091203.png",
+    "Bildquellen/Pasted image 20251203124219.png",
+    "Bildquellen/20251203_102724.jpg",
+    "Geräte und Anlagen/Filter",
+    "Bildquellen",
+    "Geräte und Anlagen/Bauteile",
+    "Geräte und Anlagen/Messvorrichtungen",
+    "Geräte und Anlagen/Maschinen",
+    "Geräte und Anlagen/Ventile"
+  ]
+}

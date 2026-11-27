@@ -1,0 +1,3 @@
+- Die Beschleunigung ist eine **physikalische Größe, die die Änderung des Bewegungszustands eines Körpers angibt**
+- SI Einheit: $\frac m{s²}$
+- $1\frac m{s²}=1\frac N{Kg}$

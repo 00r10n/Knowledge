@@ -1,0 +1,103 @@
+---
+tags:
+  - Fachaufsatz
+---
+# Einleitung
+- Relevant für großen Teil des Sprituosenmarktes
+- Teils sogar vorgeschrieben -> Whisky, Weinbrand, Rum etc
+# Gefäßwahl
+- Warum Holz?
+	- Erwünschter Sauerstoffzutritt für Reifereaktionen
+		- Abbau / überdecken unangenehmer Geschmackskomponenten
+			- Höhere Alkohole
+			- Acetaldehyde
+		- Bildung neuer aromatischer Verbindungen
+	- Ethanolyse
+		- Farb- und Geschmacks- Stoffe werden von Ethanol aus dem Holz gelöst
+- Welches Holz:
+	- üblich Eiche
+		- wenig Äste
+	- selten auch Kastanie, Pflaume o.ä.
+# Reifeprozesse im Fass
+- Durch Sauerstoffkontakt
+	- Alkohol + Sauerstoff $\frac{\rightarrow}{Fe \: oder \: Cu}$ Aldehyd + Wasser
+	- Aldehyd + Sauerstoff $\rightarrow$ Säure
+	- Aldehyd + 2 Alkohol $\rightarrow$ Acetale + Wasser
+	- Säure + Alkohol $\rightarrow$ Ester + Wasser
+- Durch Holzkontakt
+	- Ethanol löst Inhaltsstoffe aus dem Holz => Ethanolyse
+		- Farbstoff
+		- Lignin
+			- ist Polyphenol
+			- wird durch Oxidationsprozesse stückweise in kleinere Komplexe abgebaut => bis zum Vanillin
+- Alkoholverlust (Angels Share)
+	- Holz saugt sich mit Produkt voll
+	- Verdunstungsverluste (3-4%)
+# Faktoren
+- Äußere Einflüsse
+	- Lagerdauer
+		- mehr Zeit für Ethanolyse und Reifeprozesse
+		- Lagerschwund nimmt mit mehr Zeit zu
+	- Temperatur (Höhere Temperatur führt zu)
+		- Lagerschwund nimmt zu
+		- Schnellere Reifung
+		- Viskosität der Produktes nimmt ab
+		- stärkere Ethanolyse
+		- Optimal ist Kellertemperatur (=14-16°C) für gleichmäßige Reifung
+	- Temperatur Schwankungen
+		- Fassporen arbeiten
+			- dadurch wird Destillat ins Holz gezogen/ heraus gepresst
+		- Reifeprozesse werden forciert
+		- Lagerschwund nimmt zu
+	- [[Luftfeuchte]] (Höhere Feuchte im Lagerraum)
+		- Feuchte Luft = Alkoholverlust
+		- trockene Luft (<50-60%RH) = Wasserverlust + Ungünstig für Fasshaltbarkeit
+		- Optimal = 70-80%RH Alkoholverlust muss in kauf genommen werden
+		- Einfluss der Luftfeuchte auf chemische Reaktionen ist vernachlässigbar
+	- Bewegung des [Destillat](Destillation)
+		- Bewegung des Destillates verbessert das Konzentrationsgefälle an der Fasswandung un begünstigt deshalb den Stoffaustausch mit dem Fass
+		- Lagerschwund steigt geringfügig
+- Eigenschaften des Destillates
+	- Alkoholgehalt
+		- Höherer Alkoholgehalt $\rightarrow$ mehr Ethanolyse, höherer Lagerschwund, mehr Reaktionen mit Alkohol-Oxidation
+		- Geringerer Alkoholgehalt $\rightarrow$ mehr wasserlösliche Komponenten
+		- Optimum: 55-70%Vol
+	- Zusammensetzung
+		- Vorhandensein höherer Alkohole und Säuren für Sauerstoff bedingte Reifeprozesse
+- Fass
+	- Holzart
+		- Je Grobporiger desto intensivere Ethanolyse, Lagerschwund, Sauerstoffzutritt= Reifereaktionen
+		- Üblich aus Eiche (Traubeneiche)
+		- seltener andere Hölzer
+	- Fassgröße (Kleineres Fass führt zu)
+		- Größere Holzoberfläche/Volumen
+		- Schnellere Reifung
+		- stärkere Ethanolyse
+		- Mehr Lagerschwund
+	- Alter des Fasses
+		- Jüngeres Fass hat mehr Inhaltsstoffe $\rightarrow$ Stärkere Ethanolyse
+	- Vorbelegung/ Finishing
+		- artfremde Inhaltsstoffe aus Vorbelegung gehen in Destillat über
+	- Grad des Toastings
+		- Stärkeres Toasting begünstigt Ethanolyse
+		- Herauslösung von Röstaromen
+		- Sehr starkes Toasting kann Filterwirkung haben
+### Typische Aromen aus Toasting:
+- Leichtes Toasting
+	- Zartes Holzaroma
+- mittleres Toasting
+	- Würzig
+	- Kakao/ Schokolade
+- Starkes Toasting
+	- Raucharomen
+	- Karamell
+	- Röstkaffee
+# Üblich für Spirituosen
+- Brände
+	- **Whisky**
+	- **Rum**
+	- **Weinbrand**
+	- Korn
+	- einige Obstbrände
+	- Calvados
+- Auch Kräuter oder Bittere

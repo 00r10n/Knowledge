@@ -1,0 +1,2 @@
+- Chemische Verbindung aus [[Sauerstoff]] und [[Chlor]]
+- Summenformel: $ClO_2$

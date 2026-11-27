@@ -1,0 +1,41 @@
+---
+aliases:
+  - DSA
+  - Stärkeaufschluss
+---
+Um das [[Getreide]] zur Spirituosenproduktion verwenden zu können, müssen diese erst zerkleinert werden.
+# DSA Verfahren
+DSA= Druckloser Stärkeaufschluss
+- Zerkleinerung durch Mühle
+	- z.B. [[Hammermühle]] oder [[Korundmühle]]
+		 -> Lochsiebgröße: 1,2-1,5mm
+	- trocken oder mit [[Wasser]]
+		- nass beugt [[Staubexplosion]] vor
+		- trocken ist leichter zu reinigen
+- Einmaischen
+	- unter ständigem rühren mit Wasser vermengen
+		- sonst Verklumpung/ Absetzen
+	- Wassertemperatur von 40-50°C
+	- Zugabe von [Enzympräparaten](<Stärkespaltende Enzyme.md>) ([[Alpha-Amylase]] oder zerkl. [[Darrmalz]])
+	- Feinschrot zu Wasser Verhältnis: 1:3 bis 1:4
+- [[Verflüssigung]]
+	- auf etwa 70°C
+	- Rast von 30-60 min
+		- Abbau der [[Stärke]] durch [[Alpha-Amylase]]
+- [[Verzuckerung]]
+	- Abkühlung auf 55-60°C
+	- Zugabe von [[Amyloglucosidase]] und [Proteolytischen Enzymen](Eiweißspaltende Enzyme)
+	- Abbau der Stärkestückchen zu [[Zucker]]n
+	- Abbau von [[Eiweiß]]stoffen zu [[Aminosäuren]]
+		- dienen [[Hefe]] als Nährstoff
+	- meist ohne Rast.
+	- langsames Abkühlen
+		- bis 30°C
+		- <1°C/Minute
+- Ergebnis ist süße Maische
+	- mit Extraktgehalt von 17-18%mas
+	- und [[PH Wert]] 5,5-6,0
+	- Evtl [[Iodprobe]] zum Ausschluss von Unverzuckerter [[Stärke]]
+		- sollte Iodnormal (braunfärbung) sein
+		- wenn Blau: Unverzuckerte Stärke übrig
+- [[Hefe]] kann zugegeben werden. (30°C)

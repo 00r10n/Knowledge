@@ -1,0 +1,292 @@
+{
+  "main": {
+    "id": "1d93a7aaf6756d38",
+    "type": "split",
+    "children": [
+      {
+        "id": "adfff5cbc5bfcb0c",
+        "type": "tabs",
+        "dimension": 72.936400541272,
+        "children": [
+          {
+            "id": "8f65adcb57b7d85b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Destillateur/Drogenkunde/Enzianwurzel.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Enzianwurzel"
+            },
+            "group": "539460fa05389995"
+          },
+          {
+            "id": "882299ca3388a2c9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Destillateur/Drogenkunde/Johannisbrot.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Johannisbrot"
+            }
+          },
+          {
+            "id": "a3dc85df1ce881f3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Destillateur/Drogenkunde/Zitronenschale.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Zitronenschale"
+            }
+          }
+        ],
+        "currentTab": 2
+      },
+      {
+        "id": "d6f9aacd88f0996a",
+        "type": "tabs",
+        "dimension": 27.063599458728014,
+        "children": [
+          {
+            "id": "b6db2e8900779aeb",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "Destillateur/Drogenkunde/Enzianwurzel.md",
+                "options": {
+                  "collapse-filter": false,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": true,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 1.0595032708591503,
+                  "close": true
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Graph of Enzianwurzel"
+            },
+            "group": "539460fa05389995"
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8b0af053a6a7a1cf",
+    "type": "split",
+    "children": [
+      {
+        "id": "679160943421ed96",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "639c205daafd9ec1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "7c1143399f263602",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7aa36444d25a86d9",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "d4b7604446b8d45c",
+    "type": "split",
+    "children": [
+      {
+        "id": "2c6494a6714d127b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "951f800764cf4c3c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Computer/SSH.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for SSH"
+            }
+          },
+          {
+            "id": "fb62bc1acc2d25b6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Computer/SSH.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from SSH"
+            }
+          },
+          {
+            "id": "16702ae9421ab89c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "205358d891356cea",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Computer/SSH.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of SSH"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "a3dc85df1ce881f3",
+  "lastOpenFiles": [
+    "Destillateur/Drogenkunde/Johannisbrot.md",
+    "Destillateur/Drogenkunde/Zitronenschale.md",
+    "Destillateur/Drogenkunde/Enzianwurzel.md",
+    "Destillateur/Spirituosen/Enzian.md",
+    "Kräuterdestillation.md",
+    "Mazer.md",
+    "Alkohol.md",
+    "Wasser.md",
+    "Steinobst.md",
+    "Destillateur/Spirituosen/Obstbrand.md",
+    "Kernobst.md",
+    "Destillateur/Spirituosen/Gin.md",
+    "Destillateur/EU Spirituosenverordnung.md",
+    "Etherische Öle.md",
+    "Destillateur/Gärung.md",
+    "Pumpen.md",
+    "Verdrängerpumpen.md",
+    "Bildquellen/Pasted image 20250224123938.png",
+    "Bildquellen/Pasted image 20250224123738.png",
+    "Bildquellen/Pasted image 20250224123522.png",
+    "Kreiselpumpe.md",
+    "Bildquellen/Pasted image 20250224123140.png",
+    "Bildquellen/Roots_blower_-_2_lobes.svg.png",
+    "Bildquellen/Walker-Centrifugal-Pump-Parts.jpg",
+    "Destillateur/Spirituosen/Spirituose mit Wacholder.md",
+    "Destillateur/Wacholderlutter.md",
+    "Destillateur/Wacholderdestillat.md",
+    "Destillateur/Wacholderbeere.md",
+    "Bezeichnung und Aufmachung von Spirituosen.md",
+    "Destillateur/Lutterwasser.md",
+    "Kohlenstoffdioxid.md",
+    "Destillateur/Ester.md",
+    "Bildquellen/thumbnail_391896_746x466.webp",
+    "Bildquellen/Unbenannt 5.png",
+    "Bildquellen/Maltose_Haworth.svg.png",
+    "Bildquellen/brennerei-1.jpg",
+    "Body Boulders 1",
+    "Destillateur/Getreide",
+    "Body Boulders",
+    "InEntstehung",
+    "nurdasbestevonderbesten",
+    "Whisky",
+    "Destillateur/Drogenkunde",
+    "Destillateur/Spirituosen",
+    "Bildquellen",
+    "Destillateur"
+  ]
+}

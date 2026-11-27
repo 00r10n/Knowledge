@@ -1,0 +1,22 @@
+# Weißweinherstellung:
+- Weiße Trauben hängen am Stock
+- Lese
+	- Oktober - November dank Klimawandel schon früher
+	- Krankes und unreifes Lesegut wird entfernt
+- Quetschen
+- Maische
+- Keltern
+	- Trester kann z.B. zu [[Tresterbrand]] verarbeitet werden
+- Most
+	- Wird [geschwefelt](Schwefel)
+- Vorklärung
+	- Trübstoffe und Schwebstoffe setzen sich ab
+- Hefegabe
+	- Reinzucht[[Hefe]]
+- Evtl [[Zucker]]zusatz
+- Alkoholische [[Gärung]]
+	- ergibt Jungwein
+- Schwefelung
+- Abstich
+	- Hefe- Bodensatz wird Abgezogen
+- Lagerung in [[Holzfass]]

@@ -1,0 +1,163 @@
+---
+tags:
+  - wiki
+aliases:
+  - Whiskey
+MAG%: 40
+MaxZuckerG/Lfp: 0
+Rohstoffe/Verarbeitung: Gemälztes Getreide und andere Getreide
+---
+# Aus der [[EU Spirituosenverordnung]]:
+![[Pasted image 20250204152754.png]]
+# Gesetzliche Anforderungen an Whisky
+- MAG: 40%Vol
+- Abtriebsgrenze: 94,8%Vol
+- Zuckerung verboten
+- Aromatisierung verboten
+- minimum 3 Jahre in Holzfass
+- Holzfass nicht größer als 700l
+- Rohstoff:
+	- Getreide
+	- Gemälztes Getreide
+# Sorten und Herstellung
+## Scotch Malt Whisky
+- [Mälzen](Malz) der [[Gerste]]
+	- [Darren](Darrmalz) über [[Torf]]feuer
+- Schroten über [[Walzenmühle]]n
+	- Kornanteil-Verhältniss in etwa
+	- 70%: Schrot
+	- 20%: Spelze
+	- 10%: Mehl
+- Einmaischen
+	- mit [[Wasser]]
+	- 1 [[Getreide]] : 4 [[Wasser]]
+	- bei 60-65°C
+		- Temperaturoptimum für [[Beta-Amylase]]
+		- evtl. Rast halten (20-30 Minuten)
+	- Erwärmen auf 70-75°C
+		- mit Heißdampf
+		- evtl. Rast halten
+		- Temperaturoptimum für [[Alpha-Amylase]]
+	- Erwärmen auf 78°C (Läuterungstemperatur)
+	- [[Läutern]]
+		- d.h. trennen von:
+		- festen Bestandteilen = Treber
+		- Flüssigen Bestandteilen = Würze
+	- Auswaschen des Trebers mit [[Wasser]] bei steigenden Temperaturen
+		- Letzter Nachruss (90°C) wird zum Einmaischen der nächsten Charge verwendet
+	- Abkühlen bis ~20°C
+	- [[Hefe]] Zugabe
+		- Reinzuchthefen
+- Alkoholische Gärung der Würze
+	- Temperatur ~20°C
+	- 4-6 Tage
+	- Alkoholgehalt 8-10% Vol
+- [[Destillation]]
+	- Der Vergorenen Würze im Pot-Still Verfahren
+	1. Roh-/Rauh-Brand Herstellung
+		- ca 18-25%Vol
+	2. Feinbrandherstellung
+		- Fraktioniert
+		- Mittellauf bei 65-70%Vol
+- Herabsetzen auf Fassstärke
+	- ~63,5% Vol
+	- mit [[Wasser]]
+- [[Destillateur/Prozesse/Holzfasslagerung]]
+	- in [Eichenholzfass](Holzfass) (bei Scotch vorgeschrieben nur Eiche)
+	- V<700l
+	- mindestens 3 Jahre
+	- während dieser Zeit:
+		- Oxidations und Kondensationsraktionen
+		- Ethanolyse
+		- Lagerschwund
+	- übliche Lagerdauer:
+		- 10-12 Jahre oder mehr
+	- in vorbelegten, getoasteten Fässern
+		- [[Bourbon]] fass
+	- finishing gerne in [[Sherry]]- Fass
+		- Fassgröße 250-350l
+	- Herabsetzen auf Trinkstärke
+		- MAG 40% vol
+	- Vermarktung
+		- (single) cask strength
+			- Fassabfüllung ohne Herabsetzen mit Wasser
+		- Single Malt Whisky
+			- =Malz Whisky aus einer Brennerei
+			- aber zusammengestellt
+		- Single barrel:
+			- Heruntergesetzt
+			- Nur ein Fass
+		- Malt Whisky:
+			- Zusammengestellte (blending) Malzwhiskies evtl. aus verschiedenen Brennereien
+		- Peated:
+			- Verwendung von getorftem Malz
+## Grain Whisky
+- Rohstoff:
+	- [[Malz]]
+	- [[Getreide]]
+		- meistens [[Mais]]
+- Schroten des Malzes + Rohfrucht
+	- Meist mit [[Hammermühle]]
+- Einmischen mit [[Wasser]]
+	- evtl Zugabe von technischen [[Enzyme]]n
+	- [[Getreideverarbeitung Einmaischen|DSA]] verfahren
+	- Evtl. Läutern
+	- Abkühlung auf ~20°C
+- [[Hefe]]gabe
+	- mit reinzuchthefen
+- Alkoholische [[Gärung]]
+	- Würze oder Maische
+	- Temperatur 20-25°C
+	- Dauer: 4-6 Tage
+	- Alkoholgehalt 9-10%vol A.
+- [[Destillation]]
+	- Würze oder Maische
+	- im patent still Verfahren
+		- Kontinuierliches Verfahren = [[Kolonnendestillation]]
+	- Destillat hat 90-94% Vol im Mittellauf
+- Herabsetzen
+	- mit [[Wasser]]
+	- auf Fassstärke = 63,5%Vol
+- Fasslagerung
+	- Bei Scotch vorgeschrieben [[Eichenholz]] fass
+	- mindestens 3 Jahre
+	- übliche Dauer: 3 Jahre
+	- V < 700L
+	- dabei: 
+		- Oxidationsreaktionen
+		- Kondensationsreaktionen
+		- Lagerschwund
+		- Ethanolyse
+	- in gebrauchten, häufig ausgelaugten [Holzfässern](Holzfass)
+- Herabsetzen auf Trinkstärke
+	- mag: 40% vol
+- Vermarktung
+	- in Ausnahmefällen als "Grain Whisky"
+	- üblich: als Bestandteil von Blended (Scotch) Whisky
+## Blended (Scotch) Whisky
+- bis zu 50 verschiedene Whiskies werden [zusammengestellt](EU Spirituosenverordnung)
+	- Grain- und oder Malt Whiskies
+- Herabsetzen auf Trinkstärke
+	- mit [[Wasser]]
+	- Mag: 40%Vol
+- evtl Anpassung der Farbe mit [[Zuckerkulör]]
+- [[Filtration]]
+	- Häufig [[Kältefiltration]]
+- Abfüllung
+	- als Blended (Scotch) Whisky
+- Altersangaben:
+	- jüngster Bestandteil bestimmt die Angabe
+# Irish Whisky
+- hergestellt werden Malt- und Grain- Whiskys
+- ungetorft => Gefälliger
+- helle - Goldbraune Farbe
+- größere Anlagen
+- 3-Fache Destillation in Pot-Still
+	- Mittellauf ~%vol
+	- Kupferkessel ca. 2x so groß wie Schottische
+# Deutscher Whisky
+- 2020: über 250 Whiskyhersteller
+- hergestellt werden überwiegend Malt-Whiskies
+- keine einheitliche Herstellungsweise
+	- zweifache und einfache Destillation üblich, seltener in Kolonnenverfahren
+	- oft auch auf Obstbrenngeräten
