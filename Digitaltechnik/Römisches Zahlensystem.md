@@ -1,0 +1,6 @@
+Im römischen Zahlensystem gibt es keine Stellenwerte.
+Es gibt die zeichen:
+$I$, $V$, $X$,...
+diese haben jeweils eigene wertigkeiten:
+1,5,10,...
+Zahlen werden als [[Summe]]n dieser Zeichen dargestellt.

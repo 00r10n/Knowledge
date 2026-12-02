@@ -1,1 +1,1 @@
-Die Alkoholsteuer wird pro Liter Alkohol (bei 20°C) fällig und beträgt aktuell 13,03€ (Stand 2025)
+Die Alkoholsteuer wird pro Liter Alkohol (bei 20°C) fällig und beträgt aktuell 13,03€ (Stand 2025) - Wird spätestens 2027 inaktuell, da Steuererhöhung
